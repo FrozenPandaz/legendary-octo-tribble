@@ -5,6 +5,15 @@
   "nx": {
     "implicitDependencies": [
       "@org/shop"
-    ]
+    ],
+    "targets": {
+      "e2e-ci": {
+        "options": {
+          "env": {
+            "FORWARD_REPRO": "1"
+          }
+        }
+      }
+    }
   }
 }
